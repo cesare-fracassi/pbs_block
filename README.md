@@ -76,8 +76,7 @@ python scripts/update_month.py              # add every complete month after the
 
 A month is complete once it has ended (UTC): run on 15 January it adds everything up to 31 December. The update downloads the new Xatu days (and stops if Xatu does not have the last days yet; its newest days appear after about two days), the new Flashbots payloads, the new node blocks and relayscan days, then rebuilds the classification. It compares the new file with the old one block by block (and reports how many old blocks changed, which happens when a relay record arrives late) and replaces `df_blocks_pbs.parquet` only if the new file has unique sorted block numbers, no gaps and ends at the last block of the month.
 
-The monthly update needs a finished build with node data first. It was tested end to end on October 2026: the October blocks were removed and the update rebuilt them. The rebuilt file (10,780,412 blocks) has the same blocks, `is_pbs` and `builder_address` as the original, and the same `builder_name` for every October block. It differs in `builder_name` for 1,302 earlier blocks (15,799,922 to 15,807,085: `illuminate` in the original, `flashbots` in the rebuild); the cause is not established.
-
+The monthly update needs a finished build with node data first.
 ## Folder layout
 
 ```
