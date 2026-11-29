@@ -10,10 +10,10 @@ Per-block classification of whether an Ethereum block was built through the MEV-
 |---|---|---|---|
 | `block_number` | Int64 | 100% | Primary key |
 | `is_pbs` | Bool | 100% | `True` if the block was built through the PBS auction, `False` if the proposer built it or if no signal could classify it (see the limitations) |
-| `builder_address` | Utf8 | 82.1% | The builder's relay-registered public key. Only available for blocks found in relay data (signals 1 and 2 below). One builder often runs many keys at once (one major builder uses more than 70), so this is not an identifier of the company; use `builder_name` for that |
-| `builder_name` | Utf8 | 89.6% | The builder's normalized name (for example `beaverbuild`, `titan`, `flashbots`). Naming variants and mergers of the same entity are consolidated |
+| `builder_address` | Utf8 | 81.4% | The builder's relay-registered public key. Only available for blocks found in relay data (signals 1 and 2 below). One builder often runs many keys at once (one major builder uses more than 70), so this is not an identifier of the company; use `builder_name` for that |
+| `builder_name` | Utf8 | 88.8% | The builder's normalized name (for example `beaverbuild`, `titan`, `flashbots`). Naming variants and mergers of the same entity are consolidated |
 
-The coverage figures and the counts below are from the 2026-10-29 build: 10,648,035 blocks, 15,535,777 to 26,300,997, 90.2% with `is_pbs = True`.
+The coverage figures and the counts below describe the current file: 10,780,412 blocks, 15,535,777 to 26,316,188, 89.4% with `is_pbs = True`.
 
 The block timestamp and the fee recipient are not in the file (any node has them).
 

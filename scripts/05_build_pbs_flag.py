@@ -139,7 +139,7 @@ CANONICAL_MAP: list[tuple[str, str]] = [
     ("vaultbuilder", "vaultbuilder"), ("vault builder", "vaultbuilder"),
     ("mevdefender", "mevdefender"), ("mev defender", "mevdefender"), ("mev-defender", "mevdefender"),
     ("ultrasound", "ultrasound"), ("ultra sound", "ultrasound"), ("ultra-sound", "ultrasound"),
-    ("illuminate", "illuminate"),
+    ("illuminate", "flashbots"),   # "Illuminate Dmocratize Dstribute" is the Flashbots builder's extra_data tag (fee recipient 0xdafea492... is labelled "Flashbots: Builder" on Etherscan)
     ("0x4e70", "0x4e70"),
     ("aestus", "aestus"),
     ("relayooor", "relayooor"),
